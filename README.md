@@ -3,6 +3,7 @@
 - 🌱 I’m currently comp sci student. 
 - 💞️ I’m looking to collaborate on videogames and other software development
 - 📫 How to reach me josh.millonado.02@gmail.com
+- LinkedIn: https://www.linkedin.com/in/josh-millonado/
 
 <!---
 MILLjosh02/MILLjosh02 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
